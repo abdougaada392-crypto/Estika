@@ -1,1 +1,226 @@
-index.html
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ESTIKA PVC</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+header {
+  padding: 22px;
+  background: #111827;
+  border-bottom: 1px solid #d4af37;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #d4af37;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  display: block;
+  font-size: 10px;
+  color: #cbd5e1;
+  letter-spacing: 1px;
+}
+
+.profile {
+  color: #d4af37;
+  font-size: 13px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.welcome {
+  margin-bottom: 25px;
+}
+
+.welcome h2 {
+  margin-bottom: 8px;
+}
+
+.welcome p {
+  color: #94a3b8;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid #334155;
+}
+
+.card h3 {
+  color: #d4af37;
+  font-size: 14px;
+  margin-top: 0;
+}
+
+.number {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.section-title {
+  margin: 28px 0 15px;
+  color: #d4af37;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.menu button {
+  background: #1e293b;
+  border: 1px solid #334155;
+  color: white;
+  padding: 20px 10px;
+  border-radius: 12px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.menu button:active {
+  background: #334155;
+}
+
+.menu button span {
+  display: block;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.bottom {
+  margin-top: 30px;
+  padding: 20px;
+  text-align: center;
+  color: #94a3b8;
+  border-top: 1px solid #334155;
+  font-size: 12px;
+}
+
+.gold {
+  color: #d4af37;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    ESTIKA
+    <span>MODERN DESIGN & LIVING</span>
+  </div>
+  <div class="profile">مدير الورشة ⚙️</div>
+</header>
+
+<div class="container">
+
+  <div class="welcome">
+    <h2>مرحباً بك في ESTIKA 👋</h2>
+    <p>نظام إدارة ورشات PVC والألمنيوم</p>
+  </div>
+
+  <div class="stats">
+
+    <div class="card">
+      <h3>📋 الطلبات</h3>
+      <div class="number">0</div>
+      <p>الطلبات الحالية</p>
+    </div>
+
+    <div class="card">
+      <h3>👥 العملاء</h3>
+      <div class="number">0</div>
+      <p>إجمالي العملاء</p>
+    </div>
+
+    <div class="card">
+      <h3>🪟 المشاريع</h3>
+      <div class="number">0</div>
+      <p>مشاريع الورشة</p>
+    </div>
+
+    <div class="card">
+      <h3>💰 المبيعات</h3>
+      <div class="number">0 DA</div>
+      <p>إجمالي المبيعات</p>
+    </div>
+
+  </div>
+
+  <h3 class="section-title">إدارة الورشة</h3>
+
+  <div class="menu">
+
+    <button onclick="alert('قسم العملاء قيد التطوير')">
+      <span>👥</span>
+      العملاء
+    </button>
+
+    <button onclick="alert('قسم الطلبات قيد التطوير')">
+      <span>📋</span>
+      الطلبات
+    </button>
+
+    <button onclick="alert('مصمم النوافذ قيد التطوير')">
+      <span>🪟</span>
+      مصمم النوافذ
+    </button>
+
+    <button onclick="alert('قسم المخزون قيد التطوير')">
+      <span>📦</span>
+      المخزون
+    </button>
+
+    <button onclick="alert('قسم الحسابات قيد التطوير')">
+      <span>💰</span>
+      الحسابات
+    </button>
+
+    <button onclick="alert('قسم الإعدادات قيد التطوير')">
+      <span>⚙️</span>
+      الإعدادات
+    </button>
+
+  </div>
+
+</div>
+
+<div class="bottom">
+  <div class="gold">ESTIKA PVC</div>
+  MODERN DESIGN & LIVING
+  <p>© 2026 ESTIKA - جميع الحقوق محفوظة</p>
+</div>
+
+</body>
+</html>
